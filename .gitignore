@@ -175,3 +175,6 @@ cython_debug/
 __pycache__/
 *.pyc
 disney_date.json
+
+# Bot runtime data
+todos.json
