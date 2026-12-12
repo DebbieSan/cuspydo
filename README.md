@@ -147,3 +147,6 @@ Replace `San Francisco` with your desired location and
 
 Cuspydo is hosted on a DigitalOcean server.
 
+## Technical Documentation
+
+- [Infrastructure Migration & CI/CD Troubleshooting](docs/infrastructure-migration.md)
