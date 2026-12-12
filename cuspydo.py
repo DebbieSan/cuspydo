@@ -304,7 +304,7 @@ async def on_message(message):
         await message.channel.send("Hello!")
 
     elif command == "$best":
-        await message.channel.send("Chou is always the best!")
+        await message.channel.send("Chou is always git stthe best!")
 
     elif command == "$who":
         await message.channel.send(
