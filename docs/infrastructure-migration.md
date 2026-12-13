@@ -3,6 +3,7 @@
 **Date:** December 12, 2026  
 **Project:** Cuspydo Discord Bot  
 **Status:** Migration and deployment successful
+**Status:** Migration completed successfully — TOR1 decommissioned.
 
 ## 1. Objective
 
@@ -29,6 +30,9 @@ Migrate the Cuspydo Discord bot from DigitalOcean's Toronto data center (TOR1) t
 4. Created an 8.45 GB snapshot and transferred it to SFO3.
 5. Provisioned a new Droplet using the snapshot.
 6. Verified application startup and tested all seven selected Discord commands.
+7. Verified automated GitHub Actions deployments and runtime data persistence.
+8. Successfully decommissioned the original TOR1 Droplet after completing all validation checks.
+
 
 ## 4. Challenges and Solutions
 
@@ -45,12 +49,13 @@ Local development → GitHub → GitHub Actions → SSH/rsync → DigitalOcean S
 
 ## 6. Results
 
-- Successfully migrated the application to San Francisco.
-- Verified all seven selected Discord commands.
+- Successfully migrated the application from TOR1 to SFO3.
+- Verified all Discord commands and to-do list functionality.
 - Restored automated CI/CD deployments.
 - Successfully deployed and verified new application code.
-- Configured protection for runtime to-do data.
-- Retained the original server and snapshot for rollback pending final verification.
+- Protected persistent runtime data during deployments.
+- Successfully decommissioned the original Toronto Droplet.
+- Retained the migration snapshot for disaster recovery.
 
 ## 7. Skills Demonstrated
 
