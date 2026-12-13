@@ -2,7 +2,6 @@
 
 **Date:** December 12, 2026  
 **Project:** Cuspydo Discord Bot  
-**Status:** Migration and deployment successful
 **Status:** Migration completed successfully — TOR1 decommissioned.
 
 ## 1. Objective
